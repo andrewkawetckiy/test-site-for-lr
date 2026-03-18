@@ -1,0 +1,42 @@
+/* Базові стилі для скидання */
+* {
+    box-sizing: border-box; /* Важливий прийом для легшого розрахунку ширини */
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+}
+
+/* Стилі для посилань (без підкреслення) */
+a {
+    text-decoration: none;
+    color: inherit;
+    display: block; /* Щоб посилання займало всю площу li */
+    padding: 10px 15px; /* Додамо внутрішній відступ для клікабельності */
+    text-align: center;
+}
+
+/* 2. Оголошення класу "container" (контейнер Flexbox) */
+
+.container{
+    display: flex;
+    flex-direction: row;
+    border: 1px dashed white;
+    background-color:
+    #ff5599;
+}
+
+
+/* 3. Стилі для елементів списку li (Flex-елементи) */
+
+.container li{
+    flex-grow: 1;
+    margin-top: 5px; margin-bottom: 2px;
+    margin-right: 8px;
+    background-color: #ff5555;
+    list-style-type: none;
+    font-size:50px;
+}

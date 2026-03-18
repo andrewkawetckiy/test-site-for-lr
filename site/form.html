@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacts - Адаптивна навігація Flexbox</title>
+
+    <link rel="stylesheet" type="text/css" href="css/normalize.css">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+
+
+</head>
+<body>
+
+    <nav>
+        <ul class="container"> <!-- Тут додайте клас контейнер -->
+            <li><a href="index.html">Home</a></li>
+            <li><a href="info.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="form.html">Contacts</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <section class="content-section">
+            <h2>✉️ Контакти</h2>
+            <p>Proin eget tortor sed leo dictum eleifend. Maecenas ac erat quis massa pharetra efficitur. Mauris ut metus nec tortor placerat mattis. Nam ac mi vitae leo pretium lacinia.</p>
+            
+            <form action="#">
+                <label for="name">Ім'я:</label><br>
+                <input type="text" id="name" name="name"><br><br>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email"><br><br>
+                <label for="message">Повідомлення:</label><br>
+                <textarea id="message" name="message"></textarea><br><br>
+                <button type="submit">Надіслати</button>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>
